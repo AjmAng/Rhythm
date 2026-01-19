@@ -15,4 +15,7 @@
 local.properties
 
 .idea
-gradle
+build/
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradle/libs.versions.toml
